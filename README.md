@@ -16,7 +16,7 @@
 
 Quan Lev Manovich va publicar *El software toma el mando* (2013), ja va advertir que l'ordinador no era només una eina per imitar mitjans antics, sinó un ecosistema on aquests es barregen fins a crear formats completament nous. És el que ell anomena **hibridació**: el moment en què llenguatges, tècniques i interfícies que abans vivien separats es fusionen dins d'un mateix entorn de programari per generar noves espècies culturals.
 
-Més d'una dècada després, aquesta hibridació ja no passa només dins d'una pantalla, sinó que travessa el nostre propi cos i els nostres hàbits més quotidians. En aquest assaig —plantejat com una hipotètica actualització `v2.0` del llibre de Manovich— analitzo dos casos recents que formen part del meu dia a dia:
+Més d'una dècada després, aquesta hibridació ja no passa només dins d'una pantalla, sinó que travessa el nostre propi cos i els nostres hàbits més quotidians. En aquest assaig, plantejat com una hipotètica actualització `v2.0` del llibre de Manovich, analitzo dos casos recents que formen part del meu dia a dia:
 
 1. **`Human.exe` (El xip NFC subcutani):** com la biologia, el maquinari de radiofreqüència i el programari web es fusionen convertint la meva pròpia mà en una interfície física-digital.
 2. **`Music.data` (Apple Music Replay):** com l'escolta musical s'hibrida amb l'anàlisi de dades, el disseny gràfic animat i les xarxes socials per construir identitat digital.
