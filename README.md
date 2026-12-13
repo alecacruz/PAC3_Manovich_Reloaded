@@ -71,9 +71,6 @@ També m'ha cridat l'atenció el cas d'un [home que va oblidar la contrasenya de
 Aquest últim exemple mostra que la hibridació també comporta limitacions. La seguretat, les contrasenyes i la compatibilitat entre dispositius són problemes habituals del món informàtic que, amb aquesta tecnologia, passen a estar vinculats al nostre propi cos.
 
 ---
-
-
-
 ## `02` // Music.data
 
 ### Apple Music Replay
@@ -81,9 +78,48 @@ Aquest últim exemple mostra que la hibridació també comporta limitacions. La 
 
 `Software` `Big Data` `Música` `Visualització`
 
-*Aquí va el desenvolupament del segon cas.*
+Per al segon cas he escollit Apple Music Replay, ja que la música forma part del meu dia a dia. Una de les coses que més m'agrada quan s'acosta el final de l'any és descobrir quins artistes he escoltat més, quantes hores he dedicat a la música i com han anat canviant els meus gustos.
 
-<!-- Imatges del cas 2 -->
+Aquest 2026, el meu Replay mostra 13 assoliments, 25.000 minuts de reproducció, 2.500 cançons i 1.000 artistes. També puc veure com han anat canviant els meus artistes preferits durant l'any, passant per Bad Bunny, Bad Gyal, Quevedo, Troye Sivan, KAROL G, 31 FAM o l0rna.
+
+Mai m'havia plantejat que una cosa tan senzilla com escoltar música pogués generar tanta informació sobre mi.
+
+### `02.1` // De Spotify a Asana
+
+Una de les coses que em sembla més curiosa d'aquest format és com s'ha anat estenent a altres plataformes.
+
+Spotify va ser un dels primers a popularitzar aquesta idea amb Spotify Wrapped el 2016. Més endavant, el 2019, Apple va incorporar el seu propi resum amb Apple Music Replay.
+
+Actualment, trobem aquesta mateixa idea en plataformes com YouTube, Duolingo o, fins i tot, Asana, una eina de gestió de projectes que també permet descobrir estadístiques sobre la nostra activitat laboral.
+
+Em sorprèn com una idea que es va popularitzar en una aplicació de música ha acabat arribant a àmbits tan diferents com l'aprenentatge o la feina.
+
+<img width="786" height="1396" alt="Apple Music Replay’26 Top d’artistes per mes" src="https://github.com/user-attachments/assets/31442d7f-34b9-4ebd-855b-40f994652570" />
+<img width="786" height="1396" alt="Apple Music Replay’26 Assoliments" src="https://github.com/user-attachments/assets/6c7f8677-4531-43e2-82ec-127d517467fb" />
+
+
+### `02.2` // La hibridació segons Manovich
+
+Després de treballar les idees de Lev Manovich a *El software toma el mando* (2013), m'he adonat que Apple Music Replay és un bon exemple d'hibridació, ja que combina elements que podem trobar en diferents tipus de mitjans:
+
+- **Música:** reproducció de cançons en streaming.
+- **Big Data:** recopilació i anàlisi de dades.
+- **Disseny digital:** animacions, colors i gràfics.
+- **Gamificació:** medalles i assoliments.
+- **Xarxes socials:** contingut preparat per compartir.
+
+També hi podem identificar alguns dels conceptes de Manovich:
+
+**Representació numèrica:** tal com explica [Apple a la seva web oficial](https://support.apple.com/es-es/109356), les nostres reproduccions i el temps d'escolta es converteixen en dades que el programari pot analitzar.
+
+**Automatització i variabilitat:** cada usuari rep un resum diferent sense haver de fer res. El programari genera automàticament les estadístiques i les llistes de reproducció a partir dels nostres hàbits. Fins i tot podem [consultar les estadístiques mensualment](https://www.xataka.com/basics/apple-music-replay-como-ver-estadisticas-internas-que-escuchas-cada-mes).
+
+**Transcodificació cultural:** els nostres gustos musicals es transformen en gràfics, classificacions i medalles. Personalment, em fa gràcia veure com aconseguir un determinat nombre de minuts escoltats es converteix en una mena d'assoliment, com si estigués jugant a un videojoc.
+
+A més, el format visual de Replay ens permet compartir els nostres resultats a les xarxes socials, convertint els gustos musicals en una manera de mostrar una part de la nostra personalitat.
+
+---
+
 
 ## `03` // Reflexió final
 
