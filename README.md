@@ -120,14 +120,51 @@ A més, el format visual de Replay ens permet compartir els nostres resultats a 
 
 ---
 
-
 ## `03` // Reflexió final
 
-*Connexió entre els dos casos i les teories de Manovich.*
+---
+
+
+---
 
 ## `04` // Referències
 
+---
+
+### Bibliografia
+
 - Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
+
+### Webgrafia
+
+**Human.exe — Xip NFC**
+
+- G. de Rivera, L. (2020). [El dilema de ponerse (o no) un microchip bajo la piel](https://www.xataka.com/privacidad/dilema-ponerse-no-microchip-piel-uso-para-desbloquear-movil-darle-instrucciones). Xataka.
+- Babiloni, A. (2025). [Implantarse un chip en la mano para hacer trucos de magia sonaba espectacular. Hasta que olvidó la contraseña](https://www.xataka.com/magnet/hombre-se-implanto-chip-mano-para-hacer-trucos-magia-todo-bien-que-se-olvido-contrasena). Xataka.
+
+**Music.data — Apple Music Replay**
+
+- Apple. [Cómo obtener tu playlist de Apple Music Replay](https://support.apple.com/es-es/109356).
+- Fernández, Y. (2024). [Apple Music Replay: cómo ver las estadísticas internas de lo que más escuchas cada mes](https://www.xataka.com/basics/apple-music-replay-como-ver-estadisticas-internas-que-escuchas-cada-mes). Xataka.
+- Spotify. (2024). [10 Years of Spotify Wrapped](https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/).
+- Asana. [Your Year in Asana](https://help.asana.com/s/article/your-year-in-asana).
+
+### `04.1` // Fonts d'inspiració personal
+
+Més enllà de les fonts bibliogràfiques, els dos casos que he escollit neixen de la meva curiositat i afició per la tecnologia.
+
+- **[Protofy](https://protofy.xyz/):** aquesta empresa ha estat una de les meves fonts d'inspiració en el món de la tecnologia. M'han ajudat a entendre diferents conceptes tecnològics i han despertat encara més la meva curiositat per experimentar amb tecnologies com l'NFC.
+
+- **[Apple Events](https://www.apple.com/es/apple-events/):** reconec que soc una mica friki d'Apple. Miro totes les seves presentacions i m'encanta descobrir les novetats que van incorporant als seus dispositius i serveis. Per això, Apple Music Replay era un cas que em venia molt de gust analitzar des de la perspectiva de Manovich.
+
+### `04.2` // Material audiovisual propi
+
+- Vídeo de demostració del meu implant NFC subcutani.
+- Captures de pantalla del meu Apple Music Replay 2026.
+
+Tot el material audiovisual propi s'ha obtingut a partir de la meva experiència personal amb les dues tecnologies analitzades.
+
+---
 
 ### Ús d'intel·ligència artificial
 
