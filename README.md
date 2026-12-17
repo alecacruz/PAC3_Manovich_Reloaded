@@ -187,7 +187,6 @@ Tota la selecció dels casos, l'enfocament personal, el material audiovisual pro
 
 ---
 
-`EOF // End of file`
 
 © Alejandro Carrasco Cruz · UOC
 
