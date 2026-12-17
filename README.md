@@ -28,10 +28,6 @@ Més d'una dècada després, aquesta hibridació ja no passa només dins d'una p
 
 `NFC` `Biohacking` `Hardware` `Interfícies`
 
-*El cos com a interfície física-digital.*
-
-`NFC` `Biohacking` `Hardware` `Interfícies`
-
 Tenia moltes ganes de parlar d'aquest primer cas perquè és una tecnologia que, literalment, forma part de mi. Porto implantat a la mà un microxip NFC de la mida aproximada d'un gra d'arròs. Sempre m'ha fascinat el món de la tecnologia i poder experimentar amb les seves possibilitats en primera persona és una cosa que em fa especial il·lusió.
 
 Aquest xip funciona sense bateria gràcies a la tecnologia NFC (*Near Field Communication*). En el meu cas, l'utilitzo com una targeta de visita digital. Només cal apropar un telèfon mòbil compatible a la meva mà per accedir a la informació que hi tinc configurada.
@@ -94,8 +90,11 @@ Actualment, trobem aquesta mateixa idea en plataformes com YouTube, Duolingo o, 
 
 Em sorprèn com una idea que es va popularitzar en una aplicació de música ha acabat arribant a àmbits tan diferents com l'aprenentatge o la feina.
 
-<img width="786" height="1396" alt="Apple Music Replay’26 Top d’artistes per mes" src="https://github.com/user-attachments/assets/31442d7f-34b9-4ebd-855b-40f994652570" />
-<img width="786" height="1396" alt="Apple Music Replay’26 Assoliments" src="https://github.com/user-attachments/assets/6c7f8677-4531-43e2-82ec-127d517467fb" />
+<p align="center">
+  <img width="280" alt="Apple Music Replay’26 Top d’artistes per mes" src="https://github.com/user-attachments/assets/31442d7f-34b9-4ebd-855b-40f994652570" />
+  &nbsp;&nbsp;&nbsp;
+  <img width="280" alt="Apple Music Replay’26 Assoliments" src="https://github.com/user-attachments/assets/6c7f8677-4531-43e2-82ec-127d517467fb" />
+</p>
 
 
 ### `02.2` // La hibridació segons Manovich
@@ -122,10 +121,15 @@ A més, el format visual de Replay ens permet compartir els nostres resultats a 
 
 ## `03` // Reflexió final
 
+Després d'analitzar aquests dos casos i mirar-los amb les "ulleres de Manovich", m'he adonat que la hibridació no és només una teoria de llibre que passa dins d'un ordinador, sinó una cosa que ja forma part de qui soc i de com em relaciono amb el món.
+
+Soc una persona curiosa a qui li agraden mil coses diferents —la tecnologia, el món d'Apple, la música...— i que encara està descobrint exactament quin és el seu lloc i què li encaixa del tot a la vida. Pensant-hi bé, crec que això connecta molt amb el que explica Lev Manovich a *El software toma el mando* (2013): avui dia res queda tancat dins d'una sola caixa. El programari ho barreja tot, i aquesta mescla acaba creant maneres noves d'expressar-nos.
+
+En el meu cas, aquesta hibridació fins i tot m'ajuda a nivell personal. Al principi puc ser una mica tímid quan conec algú nou, però de seguida que agafo confiança m'obro molt fàcilment. Tant el meu xip NFC com l'Apple Music Replay funcionen gairebé com una carta de presentació automàtica: apropar la mà a un mòbil trenca el gel a l'instant i sempre genera conversa, i compartir el resum de la música que he escoltat durant l'any és una manera molt visual i ràpida d'ensenyar una part de la meva personalitat sense haver d'explicar gaire cosa.
+
+Al final, tant `Human.exe` com `Music.data` demostren que el programari ha pres el comandament de veritat. Ha sortit de les pantalles per integrar-se al nostre cos i per traduir els nostres gustos en dades que compartim amb els altres. Potser encara no tinc clar cap on anirà el meu futur ni quina serà la meva vocació definitiva, però fer aquest treball m'ha confirmat una cosa: m'apassiona entendre com la tecnologia evoluciona amb nosaltres i seguir experimentant-hi en primera persona.
 ---
 
-
----
 
 ## `04` // Referències
 
