@@ -128,8 +128,8 @@ Soc una persona curiosa a qui li agraden mil coses diferents —la tecnologia, e
 En el meu cas, aquesta hibridació fins i tot m'ajuda a nivell personal. Al principi puc ser una mica tímid quan conec algú nou, però de seguida que agafo confiança m'obro molt fàcilment. Tant el meu xip NFC com l'Apple Music Replay funcionen gairebé com una carta de presentació automàtica: apropar la mà a un mòbil trenca el gel a l'instant i sempre genera conversa, i compartir el resum de la música que he escoltat durant l'any és una manera molt visual i ràpida d'ensenyar una part de la meva personalitat sense haver d'explicar gaire cosa.
 
 Al final, tant `Human.exe` com `Music.data` demostren que el programari ha pres el comandament de veritat. Ha sortit de les pantalles per integrar-se al nostre cos i per traduir els nostres gustos en dades que compartim amb els altres. Potser encara no tinc clar cap on anirà el meu futur ni quina serà la meva vocació definitiva, però fer aquest treball m'ha confirmat una cosa: m'apassiona entendre com la tecnologia evoluciona amb nosaltres i seguir experimentant-hi en primera persona.
----
 
+---
 
 ## `04` // Referències
 
@@ -172,7 +172,18 @@ Tot el material audiovisual propi s'ha obtingut a partir de la meva experiència
 
 ### Ús d'intel·ligència artificial
 
-*Pendent de completar.*
+En el desenvolupament d'aquesta PAC he fet un ús limitat i transparent d'eines d'intel·ligència artificial i suport lingüístic, seguint les directrius de la UOC:
+
+- **Inspiració i suport visual (Gemini):** utilitzat com a ajuda puntual per a la pluja d'idees, l'estructura del document i algun recurs visual o il·lustració bàsica de suport.
+- **Revisió ortogràfica i sintàctica (ChatGPT i Softcatalà):** utilitzats exclusivament per revisar l'ortografia, la gramàtica i la redacció final en català.
+
+Tota la selecció dels casos, l'enfocament personal, el material audiovisual propi i la reflexió final són elaboració pròpia.
+
+**Referències de les eines utilitzades:**
+
+- Google. (2026). *Gemini* [Model d'intel·ligència artificial generativa]. https://gemini.google.com/
+- OpenAI. (2026). *ChatGPT* [Model de llenguatge extens]. https://chatgpt.com/
+- Softcatalà. (2026). *Corrector ortogràfic i gramatical* [Eina web]. https://www.softcatala.org/corrector/
 
 ---
 
